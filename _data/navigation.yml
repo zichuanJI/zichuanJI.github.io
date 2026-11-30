@@ -6,14 +6,11 @@ main:
   - title: "News"
     url: "/#-news"
 
-  - title: "Projects"
+  - title: "Papers and Projects"
     url: "/#-projects"
-
-  - title: "Skills"
-    url: "/#-experience"
 
   - title: "Honors and Awards"
     url: "/#-honors-and-awards"
 
-  - title: "Education"
+  - title: "Education and Experience"
     url: "/#-educations"
