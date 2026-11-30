@@ -28,6 +28,7 @@ Feel free to contact me via [email](mailto:jijunyu@smail.nju.edu.cn) or download
 
 # 🔥 News
 - *2026.10*: &nbsp;I received the **Yang Lanyun Leadership Scholarship**, a major scholarship at Nanjing University.
+- *2026.09*: &nbsp;I started my exchange semester at [D.CSIE](https://www.csie.ntnu.edu.tw/?lang=en), National Taiwan Normal University.
 - *2026.08*: &nbsp;I started my internship at [Shanghai AI Laboratory](https://www.shlab.org.cn/).
 - *2026.06*: &nbsp;Our project **ZhiHui** won the Second Prize in the Nanjing University OpenClaw Competition.
 - *2026.02*: &nbsp;Our team received the **Meritorious Winner** award in MCM/ICM.
