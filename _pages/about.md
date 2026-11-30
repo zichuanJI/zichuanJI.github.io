@@ -28,7 +28,7 @@ Feel free to contact me via [email](mailto:jijunyu@smail.nju.edu.cn) or download
 
 # 🔥 News
 - *2026.10*: &nbsp;I received the **Yang Lanyun Leadership Scholarship**, a major scholarship at Nanjing University.
-- *2026.09*: &nbsp;I started my exchange semester at [D.CSIE](https://www.csie.ntnu.edu.tw/?lang=en), National Taiwan Normal University.
+- *2026.09*: &nbsp;I started my exchange semester at the [Dept. of CSIE](https://www.csie.ntnu.edu.tw/?lang=en), [National Taiwan Normal University (NTNU)](https://en.ntnu.edu.tw/).
 - *2026.08*: &nbsp;I started my internship at [Shanghai AI Laboratory](https://www.shlab.org.cn/).
 - *2026.06*: &nbsp;Our project **ZhiHui** won the Second Prize in the Nanjing University OpenClaw Competition.
 - *2026.02*: &nbsp;Our team received the **Meritorious Winner** award in MCM/ICM.
@@ -65,6 +65,6 @@ Feel free to contact me via [email](mailto:jijunyu@smail.nju.edu.cn) or download
 <span class='anchor' id='-educations'></span>
 
 # 📖 Education and Experience
-- *2026.09 - 2026.12*, Exchange Student, [Department of Computer Science and Information Engineering](https://www.csie.ntnu.edu.tw/?lang=en), **National Taiwan Normal University**
+- *2026.09 - 2026.12*, Exchange Student, [Department of Computer Science and Information Engineering](https://www.csie.ntnu.edu.tw/?lang=en), **[National Taiwan Normal University](https://en.ntnu.edu.tw/)**
 - *2026.08 - Now*, Research Intern, **[Shanghai AI Laboratory](https://www.shlab.org.cn/)**, advised by Prof. [Lijun Wu](https://apeterswu.github.io/) and Ph.D. student [Yu Li](https://leey21.github.io/)
 - *2024.09 - Now*, **Nanjing University**, B.Mgmt. candidate in Information Management and Information Systems
