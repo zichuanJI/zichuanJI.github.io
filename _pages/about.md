@@ -44,7 +44,7 @@ Feel free to contact me via [email](mailto:jijunyu@smail.nju.edu.cn) or download
 
 **ZhiHui: Automated Industry News Collection and Intelligent Publishing Platform**
 
-**Team Member**
+**Project Leader**
 
 [[Code](https://github.com/Peruere1828/TrendRadar)]
 - Built an LLM application platform on top of TrendRadar for news collection, processing, summarization, and publishing.
