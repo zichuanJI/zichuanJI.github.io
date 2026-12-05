@@ -22,7 +22,7 @@ My research interests include:
 
 I am always open to research collaboration, project discussions, and internship opportunities.
 
-Feel free to contact me via [email](mailto:jijunyu@smail.nju.edu.cn) or download my [CV](/files/Junyu_Ji_CV.pdf).
+Feel free to contact me via [email](mailto:jijunyu@smail.nju.edu.cn).
 
 <span class='anchor' id='-news'></span>
 
